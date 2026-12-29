@@ -2,7 +2,7 @@ apiVersion: tekton.dev/v1
 kind: PipelineRun
 metadata:
   annotations:
-    build.appstudio.openshift.io/repo: https://github.com/openshift-assisted/assisted-service-mcp?rev={{revision}}
+    build.appstudio.openshift.io/repo: https://github.com/RHEcosystemAppEng/assisted-service-mcp?rev={{revision}}
     build.appstudio.redhat.com/commit_sha: '{{revision}}'
     build.appstudio.redhat.com/target_branch: '{{target_branch}}'
     pipelinesascode.tekton.dev/cancel-in-progress: "false"
@@ -22,7 +22,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/ai5-marketplace-tenant/assisted-service-mcp-saas-main/assisted-service-mcp-saas-main:{{revision}}
+    value: quay.io/redhat-user-workloads/ai5-marketplace-tenant/assisted-service-mcp-saas-main:{{revision}}
   - name: dockerfile
     value: Dockerfile
   - name: path-context

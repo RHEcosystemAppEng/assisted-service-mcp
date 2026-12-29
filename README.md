@@ -11,7 +11,7 @@ This MCP handles self-managed OpenShift clusters (OCP and SNO) through the Assis
 1. Clone the repository:
 
    ```bash
-   git clone git@github.com:openshift-assisted/assisted-service-mcp.git
+   git clone git@github.com:RHEcosystemAppEng/assisted-service-mcp.git
    cd assisted-service-mcp
    ```
 
@@ -147,7 +147,7 @@ This MCP handles self-managed OpenShift clusters (OCP and SNO) through the Assis
 The repository uses separate image paths for production, Konflux builds, and local development:
 
 - Production deployment image: `quay.io/redhat-services-prod/assisted-installer-tenant/saas/assisted-service-mcp`
-- Konflux build output image: `quay.io/redhat-user-workloads/ai5-marketplace-tenant/assisted-service-mcp-saas-main/assisted-service-mcp-saas-main`
+- Konflux build output image: `quay.io/redhat-user-workloads/ai5-marketplace-tenant/assisted-service-mcp-saas-main`
 - Local development image: `quay.io/ecosystem-appeng/assisted-service-mcp`
 
 The production image path is intentionally unchanged during the Konflux tenant migration.
