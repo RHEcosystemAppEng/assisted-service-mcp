@@ -25,7 +25,9 @@ This MCP handles self-managed OpenShift clusters (OCP and SNO) through the Assis
     | --- | --- | --- |
     | `TRANSPORT` | `streamable-http` (recommended) or `sse` (legacy HTTP+SSE). | `streamable-http` |
     | `INVENTORY_URL` | Assisted Service API base URL (scheme, hostname and optional port), in `<scheme>://<hostname>[:port]` format. <br>Set this env var to use a different endpoint than the default. <br>The MCP server uses this base URL, while the assisted service client library will add the relevant URL path for each tool. | `https://api.openshift.com` (Red Hat hosted service) |
+    | `PULL_SECRET_URL` | Red Hat Accounts Management endpoint used to fetch the pull secret. Set this only when targeting a different environment. | `https://api.openshift.com/api/accounts_mgmt/v1/access_token` |
     | `OFFLINE_TOKEN` | Optional server-side OCM offline token. <br>Set it to the token from step 2 as a fallback; if a client does not provide its own token, the server uses it for API calls. <br>**Note:** Use this only for local deployments where every caller is trusted, because anyone who can reach the server could use this credential. For network-accessible deployments, leave it unset and have each client send its own token. | Unset |
+    | `SSO_URL` | Red Hat SSO token endpoint used to exchange an offline token for an access token. | `https://sso.redhat.com/auth/realms/redhat-external/protocol/openid-connect/token` |
 
     To override `INVENTORY_URL`, prefix the `uv` command with `INVENTORY_URL="https://<hostname>[:port]"` or add `-e INVENTORY_URL="https://<hostname>[:port]"` to `podman run`.
 
