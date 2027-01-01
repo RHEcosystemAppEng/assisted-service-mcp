@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/python:3.13-builder
+FROM registry.access.redhat.com/hi/python:3.15-builder
 
 ENV APP_HOME=/opt/app-root/src
 WORKDIR ${APP_HOME}
